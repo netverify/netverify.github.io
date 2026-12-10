@@ -17,7 +17,11 @@
 		By <span class="catlist">
 		{% for a in post.authors %}
 		{% assign author = site.authors[a] %}
-		<a class="text-capitalize text-muted smoothscroll" href="{{ author.site }}">{{ author.name }}</a><span class="sep">, </span>
+		{% if author.site %}
+			<a class="text-capitalize text-muted smoothscroll" href="{{ author.site }}">{{ author.name }}</a>
+		{% else %}
+			<span class="text-capitalize text-muted">{{ author.name }}</span>
+		{%- endif %}<span class="sep">, </span>
 		{% endfor %}
 		</span>
 	</small>
