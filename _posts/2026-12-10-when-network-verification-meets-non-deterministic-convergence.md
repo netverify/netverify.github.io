@@ -3,6 +3,7 @@ layout: post
 title: "When network verification meets non-deterministic convergence"
 authors: [xingfang, fangdan, yifei, qiaoxiang]
 categories: [research, industry experience, network verification]
+image: assets/images/tianyan/hero.png
 tags: []
 comments: false
 ---
