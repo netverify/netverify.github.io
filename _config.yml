@@ -19,17 +19,6 @@ plugins:
   - jekyll-seo-tag
 
 authors:
-    xingfang:
-      name:          Xing Fang
-      site:          https://www.xingfang.fun/
-      bio:           "Xing Fang is a PhD student at Xiamen University and a research intern at Alibaba Cloud. His research lies at the intersection of formal methods and computer networks, with a focus on scalable network verification."
-    fangdan:
-      name:          Fangdan Ye
-      bio:           "Fangdan Ye works on network verification at Alibaba Cloud. His work includes developing Hoyan, a configuration verifier for the company's global WAN."
-    qiaoxiang:
-      name:          Qiao Xiang
-      site:          https://qiaoxiang.me/
-      bio:           "Qiao Xiang is a professor of computer science at Xiamen University, where he leads the System and Networking Group. His research focuses on the reliability, performance, and security of large-scale networks and systems."
     ratul:
       name:           Ratul Mahajan
       site:           https://ratul.org/
@@ -194,6 +183,20 @@ authors:
       avatar:        /assets/images/ennan-zhai.jpg
       bio:           "Ennan Zhai is a Director of Network Research at Alibaba Cloud now. My research focuses on building high-performance and reliable networking systems, by utilizing techniques in areas including programming languages, verification, and programmable hardware."
 
+    qiaoxiang:
+      name:          Qiao Xiang
+      site:          https://qiaoxiang.me/
+      avatar:        assets/images/qiao-xiang.jpg
+      bio:           "Qiao Xiang is a professor of computer science at Xiamen University, where he leads the System and Networking Group. His research focuses on the reliability, performance, and security of large-scale networks and systems."
+    xingfang:
+      name:          Xing Fang
+      site:          https://www.xingfang.fun/
+      avatar:        assets/images/xing-fang.jpg
+      bio:           "Xing Fang is a PhD student at Xiamen University and a research intern at Alibaba Cloud. His research lies at the intersection of formal methods and computer networks, with a focus on scalable network verification."
+    fangdan:
+      name:          Fangdan Ye
+      avatar:        assets/images/fangdan-ye.png
+      bio:           "Fangdan Ye works on network verification at Alibaba Cloud, designing formal techniques and building large-scale verification systems for the company's global production WAN, spanning configuration correctness and traffic-load properties."
 # Defaults
 defaults:
 
